@@ -1,8 +1,10 @@
 import 'package:demo_access_refresh_toeken_app/modules/login/login_view.dart';
+import 'package:demo_access_refresh_toeken_app/modules/splash/splash_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-
-void main() {
+import 'package:get_storage/get_storage.dart';
+Future <void> main()async {
+  await GetStorage.init();
   runApp(const MyApp());
 }
 
@@ -32,7 +34,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const LoginView(),
+      home: const SplashView(),
     );
   }
 }
